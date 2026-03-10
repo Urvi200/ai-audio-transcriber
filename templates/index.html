@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Speech Transcription</title>
+</head>
+
+<body>
+
+<h2>Upload Audio File</h2>
+
+<form action="/upload" method="POST" enctype="multipart/form-data">
+<input type="file" name="audio" required>
+<button type="submit">Upload</button>
+</form>
+
+{% if transcription %}
+
+<h3>Transcription</h3>
+<p>{{ transcription }}</p>
+
+<h3>Sentiment</h3>
+<p>{{ sentiment }}</p>
+
+{% endif %}
+
+</body>
+</html>
